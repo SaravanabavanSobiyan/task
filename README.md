@@ -3,6 +3,7 @@ Nginx proxy, FastAPI app, PostgreSQL. Local staging with Docker Compose.
 
 ## Requirements
 Docker with Compose v2, make, bash, curl. Python 3.12 for tests.
+On Windows, run these commands from Git Bash with Docker Desktop's Linux engine running.
 
 ## Quick start
     make up
