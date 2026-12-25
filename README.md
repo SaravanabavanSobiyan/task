@@ -48,7 +48,7 @@ Single host, one operator, synthetic data only.
 - Backups are local, unencrypted and unscheduled. Avoid writes during backup (checksum is taken separately).
 - Database schema migrations are not handled.
 - Local deploy uses locally built images, not the GHCR images from CI.
-- This deliverable is a source folder, not a configured GitHub repository; the workflow has not been run on GitHub.
+- GitHub Actions is configured in the repository, but its first run and simulated gate failures have not yet been verified.
 - `docs/demo-script.md` is a recording outline; no demo video is included.
 
 ## AI assistance
