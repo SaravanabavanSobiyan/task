@@ -1,0 +1,7 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "synthetic-demo-secret"
+description = "Fake secret used to demonstrate the release gate"
+regex = '''NEIRAH_FAKE_SECRET_[A-Z0-9]{16}'''
